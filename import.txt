@@ -1,0 +1,4 @@
+to delete any file get the id of the created feed and apikey of user linked with user and then Give an delete request that's all    
+
+Refer the 1:56:34 time stamp for what actually happend
+The data has been modified, but not saved. Are you sure you wish to discard the changes?
